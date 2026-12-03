@@ -4,8 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B23A22'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23FFFFFF' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
 <title>Kseniya Nesterova — Life Coaching</title>
+<meta name="description" content="One-on-one life coaching with Kseniya Nesterova. You bring what's on your mind — I'll bring curiosity, thoughtful questions, and a fresh perspective. Book a practice conversation." />
+<meta property="og:title" content="Kseniya Nesterova — Life Coaching" />
+<meta property="og:description" content="You bring what's on your mind. I'll bring curiosity, thoughtful questions, and a fresh perspective." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nesterova-advisory.com/" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -135,41 +140,6 @@ section.band{padding:72px 0}
 .form-status{font-size:15px;color:var(--muted);margin:14px 0 0;display:none}
 .form-status.show{display:block}
 
-/* Preview switcher — mockup control: view the site at phone width or full width */
-.preview-bar{position:relative;z-index:80;background:#2C2723;color:#F6F1E7;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
-.pv-label{font-size:13.5px;font-weight:600;color:#EDE6DA}
-.pv-toggle{display:inline-flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px;gap:2px}
-.pv-btn{background:none;border:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:700;color:#EDE6DA;padding:7px 18px;border-radius:999px}
-.pv-btn[aria-pressed="true"]{background:#FAF7F1;color:#2C2723}
-.pv-note{font-size:12.5px;color:#CFC4B2}
-
-/* Phone-width preview frame */
-body.preview-mobile{background:#E8E0D0}
-body.preview-mobile .device{max-width:390px;margin:28px auto 40px;background:var(--bg);border:1px solid #C9BBA0;border-radius:36px;box-shadow:0 24px 60px rgba(44,39,35,.18)}
-body.preview-mobile .site-header{border-radius:36px 36px 0 0}
-body.preview-mobile .site-footer{border-radius:0 0 36px 36px}
-body.preview-mobile .wrap{padding:0 20px}
-body.preview-mobile .header-in{padding:12px 20px}
-body.preview-mobile .menu-btn{display:block}
-body.preview-mobile .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 16px 18px}
-body.preview-mobile .main-nav.open{display:flex}
-body.preview-mobile .main-nav .header-cta{margin:10px 0 0}
-body.preview-mobile .cols-3{grid-template-columns:1fr}
-body.preview-mobile .two-col,body.preview-mobile .practice-grid{grid-template-columns:1fr;gap:32px}
-body.preview-mobile .round-img{height:400px}
-body.preview-mobile .round-img.hero-img{height:auto}
-body.preview-mobile .hero h1,body.preview-mobile .page-title h1{font-size:40px}
-body.preview-mobile .two-col h2[style]{font-size:38px !important}
-body.preview-mobile .sec-head h2,body.preview-mobile .split h2,body.preview-mobile .practice-grid h2{font-size:31px}
-body.preview-mobile section.band{padding:52px 0}
-body.preview-mobile .practice-panel{padding:28px 22px}
-body.preview-mobile .f-row{grid-template-columns:1fr}
-body.preview-mobile .form-card{padding:22px 18px}
-body.preview-mobile .hero{padding:40px 0 52px}
-body.preview-mobile .hero-actions{flex-direction:column;align-items:stretch}
-body.preview-mobile .quote-line{font-size:24px}
-body.preview-mobile .footer-in{padding:32px 20px;flex-direction:column}
-
 /* Footer */
 .site-footer{border-top:1px solid var(--line);background:var(--surface)}
 .footer-in{max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:space-between}
@@ -198,24 +168,19 @@ body.preview-mobile .footer-in{padding:32px 20px;flex-direction:column}
   .form-card{padding:22px 18px}
   .hero{padding:40px 0 52px}
 }
-@media (max-width:480px){
-  body.preview-mobile{background:var(--bg)}
-  body.preview-mobile .device{max-width:none;margin:0 auto;border:0;border-radius:0;box-shadow:none}
-  body.preview-mobile .site-header,body.preview-mobile .site-footer{border-radius:0}
-  .pv-note{display:none}
-}
 </style>
 </head>
-<body class="preview-mobile">
-
-<div class="preview-bar">
-  <span class="pv-label">Preview:</span>
-  <span class="pv-toggle" role="group" aria-label="Preview size">
-    <button class="pv-btn" id="pvMobile" aria-pressed="true">Mobile</button>
-    <button class="pv-btn" id="pvDesktop" aria-pressed="false">Desktop</button>
-  </span>
-  <span class="pv-note" id="pvNote">Phone width · 390 px — everything stacks in one column, as on a real phone</span>
-</div>
+<body>
+<!-- Hidden static copy of the contact form so Netlify registers it at deploy time (the visible form is cloned from a template by JavaScript) -->
+<form name="contact" method="POST" data-netlify="true" hidden>
+  <input type="hidden" name="form-name" value="contact" />
+  <input type="text" name="first" />
+  <input type="text" name="last" />
+  <input type="email" name="email" />
+  <input type="tel" name="phone" />
+  <input type="text" name="topic" />
+  <textarea name="message"></textarea>
+</form>
 
 <div class="device" id="deviceFrame">
 <header class="site-header">
@@ -592,9 +557,9 @@ body.preview-mobile .footer-in{padding:32px 20px;flex-direction:column}
 </footer>
 </div><!-- /.device -->
 
-<!-- Shared contact form (real form — opens the visitor's email app addressed to Kseniya) -->
+<!-- Shared contact form — Netlify Forms: submissions are stored in the Netlify dashboard -->
 <template id="contactFormTpl">
-  <form class="contact-form form-card" novalidate>
+  <form class="contact-form form-card" name="contact" method="POST" data-netlify="true" novalidate>
     <div class="f-row">
       <div class="f-field"><label for="">First name</label><input type="text" name="first" autocomplete="given-name" /></div>
       <div class="f-field"><label for="">Last name</label><input type="text" name="last" autocomplete="family-name" /></div>
@@ -693,32 +658,31 @@ body.preview-mobile .footer-in{padding:32px 20px;flex-direction:column}
       status.classList.add("show");
       return;
     }
-    var name = (first + " " + last).trim();
-    var subject = "Website message from " + name + (topic ? " — " + topic : "");
-    var lines = ["Name: " + name, "Email: " + email];
-    if (phone) lines.push("Phone: " + phone);
-    if (topic) lines.push("What's on my mind: " + topic);
-    lines.push("", message);
-    var href = "mailto:hello@nesterova-advisory.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
-    status.textContent = "Opening your email app with your message ready to send to hello@nesterova-advisory.com.";
+    var btn = form.querySelector('button[type="submit"]');
+    status.textContent = "Sending…";
     status.classList.add("show");
-    window.location.href = href;
+    if (btn) btn.disabled = true;
+    var body = new URLSearchParams();
+    body.append("form-name", "contact");
+    body.append("first", first);
+    body.append("last", last);
+    body.append("email", email);
+    body.append("phone", phone);
+    body.append("topic", topic);
+    body.append("message", message);
+    fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
+      .then(function(res){
+        if (!res.ok) throw new Error("Form submit failed: " + res.status);
+        status.textContent = "Thank you — your message has been sent. I'll get back to you within 1–2 business days.";
+        status.classList.add("show");
+        form.reset();
+      })
+      .catch(function(){
+        status.textContent = "Sorry, the message couldn't be sent. Please write to me directly at hello@nesterova-advisory.com.";
+        status.classList.add("show");
+      })
+      .finally(function(){ if (btn) btn.disabled = false; });
   });
-
-  var pvNote = document.getElementById("pvNote");
-  function setPreview(mode){
-    var mobile = mode === "mobile";
-    document.body.classList.toggle("preview-mobile", mobile);
-    document.getElementById("pvMobile").setAttribute("aria-pressed", mobile ? "true" : "false");
-    document.getElementById("pvDesktop").setAttribute("aria-pressed", mobile ? "false" : "true");
-    pvNote.textContent = mobile
-      ? "Phone width · 390 px — everything stacks in one column, as on a real phone"
-      : "Full width — how the site looks on a computer";
-    document.getElementById("mainNav").classList.remove("open");
-    document.getElementById("menuBtn").setAttribute("aria-expanded","false");
-  }
-  document.getElementById("pvMobile").addEventListener("click", function(){ setPreview("mobile"); });
-  document.getElementById("pvDesktop").addEventListener("click", function(){ setPreview("desktop"); });
 
   document.getElementById("menuBtn").addEventListener("click", function(){
     var nav = document.getElementById("mainNav");
